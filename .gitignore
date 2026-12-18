@@ -1,0 +1,8 @@
+/out/
+__pycache__/
+*.dll
+*.exe
+*.pdb
+*.zip
+*.log
+*.cfg
